@@ -25,3 +25,24 @@ A basic digital circuit for adding two 1-bit binary inputs.
 ### Status
 Source code and testbench prepared.
 Vivado simulation pending.
+
+
+Half Adder Truth Table
+
+Input A| Input B| Sum| Carry
+0| 0| 0| 0
+0| 1| 1| 0
+1| 0| 1| 0
+1| 1| 0| 1
+
+Logic Equations
+
+- Sum = A XOR B
+- Carry = A AND B
+
+Learning Outcomes
+
+- Understanding combinational logic.
+- Implementing XOR and AND operations.
+- Writing Verilog HDL modules.
+- Preparing a basic Verilog testbench.
