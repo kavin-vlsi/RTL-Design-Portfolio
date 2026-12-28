@@ -46,3 +46,9 @@ Learning Outcomes
 - Implementing XOR and AND operations.
 - Writing Verilog HDL modules.
 - Preparing a basic Verilog testbench.
+
+## Logic Diagram
+
+The Half Adder uses:
+- XOR gate for Sum.
+- AND gate for Carry.
