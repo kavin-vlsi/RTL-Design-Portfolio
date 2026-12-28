@@ -51,3 +51,15 @@ Learning Outcomes
 The Half Adder uses:
 - XOR gate for Sum.
 - AND gate for Carry.
+
+## Expected Simulation Output
+
+A| B| Sum| Carry
+0| 0| 0| 0
+0| 1| 1| 0
+1| 0| 1| 0
+1| 1| 0| 1
+
+All four input combinations are covered by the testbench.
+
+Verification Status: Expected outputs documented. Vivado simulation is pending.
