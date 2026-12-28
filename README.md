@@ -26,7 +26,7 @@ A basic digital circuit for adding two 1-bit binary inputs.
 Source code and testbench prepared.
 Vivado simulation pending.
 
-##Half Adder Truth Table
+### Half Adder Truth Table
 
 Input A| Input B| Sum| Carry
 0| 0| 0| 0
