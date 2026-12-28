@@ -27,7 +27,7 @@ Source code and testbench prepared.
 Vivado simulation pending.
 
 
-Half Adder Truth Table
+###Half Adder Truth Table
 
 Input A| Input B| Sum| Carry
 0| 0| 0| 0
