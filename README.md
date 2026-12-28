@@ -58,15 +58,12 @@ The Half Adder uses:
 
 ## Expected Simulation Output
 
-A| B| Sum| Carry
-
-0| 0| 0| 0
-
-0| 1| 1| 0
-
-1| 0| 1| 0
-
-1| 1| 0| 1
+| A | B | Sum | Carry |
+|---|---|---|---|
+| 0 | 0 | 0 | 0 |
+| 0 | 1 | 1 | 0 |
+| 1 | 0 | 1 | 0 |
+| 1 | 1 | 0 | 1 |
 
 All four input combinations are covered by the testbench.
 
